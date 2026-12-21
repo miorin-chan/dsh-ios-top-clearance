@@ -9,7 +9,6 @@ at phone widths (`max-width: 767px`), the plugin insets `#root` by 16 px so the 
 and drawer opener clear the system scroll-edge blur.
 Browser tabs, Desktop, and internal frame layouts stay untouched.
 
-Requires DeepSeek Harness `0.2.2-rc.3` or newer.
 Enable **iOS top clearance** in **Mobile Modular Improvement Plan**, or install standalone from a checkout:
 
 ```sh
