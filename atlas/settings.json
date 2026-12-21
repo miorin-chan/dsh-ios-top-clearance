@@ -5,6 +5,7 @@
     {
       "id": "enabled",
       "control": "switch",
+      "group": "@miorin/dsh-atlas-profile#layout",
       "title": {
         "de": "Oberer Abstand unter iOS",
         "en": "iOS top clearance",
