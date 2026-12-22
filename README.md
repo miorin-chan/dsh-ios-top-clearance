@@ -9,7 +9,7 @@ at phone widths (`max-width: 767px`), the plugin insets `#root` by 16 px so the 
 and drawer opener clear the system scroll-edge blur.
 Browser tabs, Desktop, and internal frame layouts stay untouched.
 
-Enable **iOS top clearance** in **Mobile Modular Improvement Plan**, or install standalone from a checkout:
+Build from a checkout and install into the Web profile:
 
 ```sh
 pnpm install
